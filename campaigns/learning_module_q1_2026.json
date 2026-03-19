@@ -1,0 +1,78 @@
+{
+  "campaign_id": "exfl-learn-q1-2026",
+  "name": "Exfluential Learning Module Launch — Q1 2026",
+  "objective": "Drive awareness and adoption of the Exfluential Learning module among Brand Directors and Field Enablement teams at mid-to-large pharma and medtech companies.",
+  "module_focus": "Learning — structured, trackable education for distributed provider networks",
+  "positioning": {
+    "primary_message": "Exfluential's Learning module gives healthcare brands a single place to build, deploy, and track structured education for their provider networks — without the compliance overhead of standalone LMS tools.",
+    "proof_points": [
+      "Learning sits inside the same platform as provider onboarding, asset distribution, and co-op programs — no separate logins, no siloed data.",
+      "Completion tracking and reporting are built in, so field teams see real-time engagement without manual data pulls.",
+      "Course content can be segmented by specialty, region, or tier — ensuring the right provider gets the right module.",
+      "Brands can link learning completion to store credit or co-op eligibility, creating a direct incentive loop."
+    ],
+    "differentiation": "Unlike standalone LMS platforms, Exfluential Learning is already connected to your provider roster, your asset library, and your co-op/store programs — giving you a closed-loop system from education to activation.",
+    "approved_claims": [
+      "Build and deploy structured learning paths for distributed provider networks.",
+      "Track completion and engagement across provider segments in real time.",
+      "Link learning completion to co-op eligibility or store credit within the same platform.",
+      "Segment course content by specialty, region, or provider tier.",
+      "No separate LMS login — Learning is natively integrated with Exfluential's provider onboarding and distribution modules."
+    ],
+    "forbidden_phrases": [
+      "revolutionary",
+      "game-changing",
+      "transformative",
+      "seamless",
+      "best-in-class",
+      "unlock",
+      "leverage",
+      "cutting-edge",
+      "innovative solution",
+      "robust",
+      "powerful platform",
+      "world-class",
+      "unprecedented",
+      "utilize"
+    ]
+  },
+  "target_audiences": [
+    "brand_directors",
+    "field_enablement",
+    "commercial_ops"
+  ],
+  "content_tasks": [
+    {
+      "task_id": "task-001",
+      "content_type": "email",
+      "channel": "email",
+      "audience_segment": "brand_directors",
+      "goal": "Introduce the Learning module and drive a demo request. Focus on the reporting and compliance angle — brand directors care about visibility and risk reduction.",
+      "word_count_target": 250,
+      "context_notes": "This is the first touch in a 3-email nurture sequence. Keep it short. One ask."
+    },
+    {
+      "task_id": "task-002",
+      "content_type": "linkedin_post",
+      "channel": "linkedin",
+      "audience_segment": "field_enablement",
+      "goal": "Build organic awareness of Exfluential Learning among field enablement practitioners. Speak to the pain of managing disparate training tools and fragmented provider data.",
+      "word_count_target": 180,
+      "context_notes": "Conversational tone appropriate for LinkedIn. No hard sell. Invite comment or DM."
+    },
+    {
+      "task_id": "task-003",
+      "content_type": "one_pager",
+      "channel": "sales",
+      "audience_segment": "commercial_ops",
+      "goal": "Give sales reps a leave-behind that positions Exfluential Learning against standalone LMS tools. Highlight the integration story and the incentive loop (learning completion → co-op eligibility).",
+      "word_count_target": 400,
+      "context_notes": "This will be used in in-person meetings and emailed after demos. Format: headline, 3-4 benefit bullets, differentiation statement, CTA."
+    }
+  ],
+  "metadata": {
+    "quarter": "Q1 2026",
+    "owner": "marketing@exfluential.com",
+    "status": "approved_for_execution"
+  }
+}
